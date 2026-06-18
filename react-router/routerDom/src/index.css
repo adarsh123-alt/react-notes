@@ -1,0 +1,28 @@
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+  background:#b6b3b3;
+  box-shadow:0 2px 10px rgba(0,0,0,0.3);
+}
+
+.nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+.nav div{
+    display: flex ;
+    align-items: center;
+    gap: 40px;
+
+}
+.nav a:hover{
+  color:#00bcd4;
+}
+body{
+    background-color: black;
+    color: white;
+}

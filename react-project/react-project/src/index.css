@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* utility class for hiding scrollbars */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* a simple fade-in + slide-up animation that can be reused */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.5s ease-out forwards;
+}
+#right::-webkit-scrollbar {
+  /* custom styles for the right content container */
+  display: none;
+}
+*{
+    transition: all 0.3s ease;
+}
